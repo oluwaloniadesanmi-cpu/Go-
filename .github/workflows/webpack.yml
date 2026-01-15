@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bright Future Academy</title>
+  <meta name="description" content="Official website of Bright Future Academy" />  <!-- Tailwind CSS -->  <script src="https://cdn.tailwindcss.com"></script>  <!-- Font Awesome Icons -->  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body class="bg-gray-100 text-gray-800"><!-- HEADER / NAVBAR --><header class="bg-blue-700 text-white">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <div class="flex items-center space-x-3">
+      <img src="https://via.placeholder.com/50" alt="School Logo" class="rounded-full" />
+      <h1 class="text-xl font-bold">Bright Future Academy</h1>
+    </div>
+    <nav class="space-x-4">
+      <a href="#home" class="hover:underline">Home</a>
+      <a href="#about" class="hover:underline">About</a>
+      <a href="#academics" class="hover:underline">Academics</a>
+      <a href="#gallery" class="hover:underline">Gallery</a>
+      <a href="#contact" class="hover:underline">Contact</a>
+    </nav>
+  </div>
+</header><!-- HERO SECTION --><section id="home" class="bg-white">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-6 items-center py-16 px-4">
+    <div>
+      <h2 class="text-4xl font-bold mb-4">Welcome to Bright Future Academy</h2>
+      <p class="text-gray-600 mb-6">Providing quality education and nurturing future leaders.</p>
+      <button class="bg-blue-700 text-white px-6 py-3 rounded">Enroll Now</button>
+    </div>
+    <img src="https://via.placeholder.com/600x400" alt="School Building" class="rounded shadow" />
+  </div>
+</section><!-- ABOUT SECTION --><section id="about" class="py-16">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-6 items-center px-4">
+    <img src="https://via.placeholder.com/500x350" alt="Students Learning" class="rounded shadow" />
+    <div>
+      <h2 class="text-3xl font-bold mb-4">About Our School</h2>
+      <p class="text-gray-600">Bright Future Academy is committed to academic excellence, moral values, and skill development for students.</p>
+    </div>
+  </div>
+</section><!-- ACADEMICS --><section id="academics" class="bg-white py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-10">Our Academics</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-gray-100 p-6 rounded shadow text-center">
+        <img src="https://via.placeholder.com/300x200" class="mb-4 rounded" />
+        <h3 class="font-semibold">Nursery & Primary</h3>
+      </div>
+      <div class="bg-gray-100 p-6 rounded shadow text-center">
+        <img src="https://via.placeholder.com/300x200" class="mb-4 rounded" />
+        <h3 class="font-semibold">Junior Secondary</h3>
+      </div>
+      <div class="bg-gray-100 p-6 rounded shadow text-center">
+        <img src="https://via.placeholder.com/300x200" class="mb-4 rounded" />
+        <h3 class="font-semibold">Senior Secondary</h3>
+      </div>
+    </div>
+  </div>
+</section><!-- GALLERY --><section id="gallery" class="py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-10">School Gallery</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <img src="https://via.placeholder.com/300" class="rounded shadow" />
+      <img src="https://via.placeholder.com/300" class="rounded shadow" />
+      <img src="https://via.placeholder.com/300" class="rounded shadow" />
+      <img src="https://via.placeholder.com/300" class="rounded shadow" />
+    </div>
+  </div>
+</section><!-- CONTACT --><section id="contact" class="bg-white py-16">
+  <div class="max-w-xl mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-6 text-center">Contact Us</h2>
+    <form onsubmit="sendMessage(event)" class="space-y-4">
+      <input type="text" placeholder="Parent Name" class="w-full p-3 border rounded" required />
+      <input type="email" placeholder="Email Address" class="w-full p-3 border rounded" required />
+      <textarea placeholder="Message" class="w-full p-3 border rounded" required></textarea>
+      <button class="w-full bg-blue-700 text-white py-3 rounded">Send Message</button>
+    </form>
+    <p id="status" class="text-green-600 mt-3 text-center"></p>
+  </div>
+</section><!-- FOOTER --><footer class="bg-gray-900 text-white text-center p-4">
+  <p>&copy; 2026 Bright Future Academy. All Rights Reserved.</p>
+</footer><!-- JAVASCRIPT --><script>
+  function sendMessage(e) {
+    e.preventDefault();
+    document.getElementById('status').innerText = 'Message sent successfully (demo).';
+  }
+</script></body>
+</html>
